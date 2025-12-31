@@ -1,0 +1,3 @@
+Note
+You cannot change your email address if your administrator has enabled single sign-on (SSO) or if you did not successfully verify the original email address.
+For example, if the email address was entered incorrectly or is a non-working email address, you will need to create a new account with a working email address and move domains.
